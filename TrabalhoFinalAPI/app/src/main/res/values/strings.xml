@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">CarTrackr</string>
+
+<!--    Strings da AuthActivity e suas BottomSheets    -->
+    <string name="email">E-mail</string>
+    <string name="password">Senha</string>
+    <string name="login">Entrar</string>
+    <string name="newAccount">Criar Conta</string>
+    <string name="or">OU</string>
+    <string name="loginWithPhone">Acessar com Telefone</string>
+    <string name="phoneNumber">Número do Telefone</string>
+    <string name="verificationCode">Código de verificação</string>
+    <string name="confirmPassword">Confirmar Senha</string>
+<!--    Strings da AuthActivity e suas BottomSheets    -->
+
+    <string name="greeting_format">Olá, %s</string>
+    <string name="welcome_message_format">Bem-vindo, %s!</string>
+    <string name="logout_title">Sair</string>
+    <string name="logout_message">Deseja realmente sair da sua conta?</string>
+    <string name="logout_confirm">Sair</string>
+    <string name="cancel">Cancelar</string>
+    <string name="user_default">Usuário</string>
+    <string name="novo_carro">Novo Carro</string>
+    <string name="greetings">Olá!</string>
+    <string name="nome_usuario">Usuário</string>
+    <string name="editar_perfil">Editar Perfil</string>
+    <string name="nome">Nome</string>
+    <string name="salvar">Salvar</string>
+    <string name="sair">Sair</string>
+    <string name="opcoes">Opções</string>
+    <string name="imagem_do_carro">Imagem do Carro</string>
+    <string name="nome_do_veiculo">Nome do veículo</string>
+    <string name="placa">Placa</string>
+    <string name="ano">Ano</string>
+    <string name="nome_do_carro">Nome do Carro</string>
+    <string name="placa_abc_1234">Placa: ABC-1234</string>
+    <string name="ano_2023_2024">Ano: 2023/2024</string>
+    <string name="erro">Erro desconhecido</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93115271213",
+    "project_id": "trabalho-final-api",
+    "storage_bucket": "trabalho-final-api.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93115271213:android:a1aa5fe6d07f36c5aa50a4",
+        "android_client_info": {
+          "package_name": "posmoveis.samuelparzianello.trabalhofinalapi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYCweDmmkjwWR1oaK_l81u8iJLfOKdyZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
